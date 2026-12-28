@@ -8,14 +8,14 @@
   <img src="./rich_thumnail.png" alt="Preview of rich 3D room" width="100%">
 </a>
 
-*Click the preview image above to launch the interactive 3D room in your browser.*
+*Click the preview image above to launch the interactive 3D room in your browser, or [watch the full walkthrough on YouTube](https://youtu.be/kJHOha8Aw3Q).*
 
 </div>
 
 ---
 
 ## 📖 About This Archive
-This repository preserves **`rich`**, a multi-story voxel mansion originally built by **krisy** on Rooms.xyz (`rooms.xyz/krisy/rich`) prior to the platform's January 31, 2027 sunset—where it reached **1,396 likes**, **6,572 views**, and **8 remixes**.
+This repository preserves **`rich`**, a multi-story voxel mansion originally built by **krisy** on Rooms.xyz (`rooms.xyz/krisy/rich`) prior to the platform's January 31, 2027 sunset—where it reached **1,396 likes**, **6,574 views**, and **3 remixes**.
 
 ### ✨ Floor-by-Floor Highlights
 * **Top Floor (Entertainment Lounge & Rooftop):** Features a pool table, foosball machine, bar, gaming setup, TV and sofa lounge, grand piano, and a two-story fish tank rising up from the mid floor, topped with rooftop solar panels.
@@ -26,9 +26,15 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 ---
 
 ## 🎥 Video Walkthrough
-[![Watch the video walkthrough on YouTube](https://youtube.com)](https://youtube.com)
 
-*Click the thumbnail above to watch the full room tour on YouTube.*
+<div align="center">
+  <a href="https://youtu.be/kJHOha8Aw3Q">
+    <img src="https://youtube.com" alt="Full Mansion Walkthrough: rich by krisy" width="75%">
+  </a>
+  <br>
+  <em>Click the thumbnail above to watch the full walkthrough on YouTube.</em>
+</div>
+
 ---
 
 ## 📦 Repository Files
