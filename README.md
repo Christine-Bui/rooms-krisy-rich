@@ -9,4 +9,4 @@ An interactive 3D space originally created by **krisy** on Rooms.xyz (`rooms.xyz
 
 ## View in Browser
 Explore the 3D room live via GitHub Pages:
-`[https://github.io](https://christine-bui.github.io/rooms-krisy-rich/)`
+[https://github.io](https://christine-bui.github.io/rooms-krisy-rich/)
