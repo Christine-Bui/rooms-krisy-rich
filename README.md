@@ -4,9 +4,9 @@
 
 **Created by `krisy` on Rooms.xyz**
 
-<br>
-
-[![Preview of rich 3D room](./rich_thumnail.png)](https://christine-bui.github.io/rooms-krisy-rich/)
+<a href="https://github.io">
+  <img src="./rich_thumnail.png" alt="Preview of rich 3D room" width="100%">
+</a>
 
 *Click the preview image above to launch the interactive 3D room in your browser.*
 
@@ -17,10 +17,11 @@
 ## 📖 About This Archive
 This repository preserves **`rich`**, a multi-story voxel mansion originally built by **krisy** on Rooms.xyz (`rooms.xyz/krisy/rich`) prior to the platform's January 31, 2027 sunset—where it reached **1,396 likes**, **6,572 views**, and **8 remixes**.
 
-### ✨ Highlights Inside the Build
-* **Penthouse & Rooftop:** Open-air top-floor lounge with a home theater, ping-pong and pool tables, indoor lap pool, and rooftop solar panel arrays.
-* **Ground-Floor Garage:** Multi-car garage stocked with red, yellow, and white sports cars plus a workshop corner.
-* **Outdoor Grounds:** Swimming pool with waterfall and floaties, shaded poolside cabana, cherry blossom garden with a telescope and fountain, and a roadside ice cream truck.
+### ✨ Floor-by-Floor Highlights
+* **Top Floor (Entertainment Lounge & Rooftop):** Features a pool table, foosball machine, bar, gaming setup, TV and sofa lounge, grand piano, and a two-story fish tank rising up from the mid floor, topped with rooftop solar panels.
+* **Mid Floor (Living Quarters):** Includes a master bedroom, a second bedroom, laundry room, full kitchen, living room, and the base of the two-story fish tank.
+* **Ground Floor (Garage):** A full multi-car garage packed with sports cars.
+* **Outdoor Grounds:** Features a swimming pool, jacuzzi, shaded poolside cabana, mini golf course, greenhouse, and a cherry blossom garden with a lake, fountain, and telescope.
 
 ---
 
