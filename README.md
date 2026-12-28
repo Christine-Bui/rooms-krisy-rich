@@ -22,6 +22,7 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 * **Mid Floor (Living Quarters):** Includes a master bedroom, a second bedroom, laundry room, full kitchen, living room, and the base of the two-story fish tank.
 * **Ground Floor (Garage):** A full multi-car garage packed with sports cars.
 * **Outdoor Grounds:** Features a swimming pool, jacuzzi, shaded poolside cabana, mini golf course, greenhouse, and a cherry blossom garden with a lake, fountain, and telescope.
+* **Interactive Elements:** Includes clickable items throughout the house that trigger movements, sounds, or animations in the original Rooms.xyz build (preserved inside `krisy-rich.zip`).
 
 ---
 
@@ -57,8 +58,8 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 | File | Format | Description |
 | :--- | :---: | :--- |
 | **[`index.html`](./index.html)** | HTML / Web | Lightweight interactive 3D viewer powered by Google `<model-viewer>`. |
-| **[`krisy-rich.glb`](./rich.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
-| **[`krisy-rich.zip`](./rich.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets. |
+| **[`krisy-rich.glb`](./krisy-rich.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
+| **[`krisy-rich.zip`](./krisy-rich.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets and click-trigger scripts. |
 | **[`rich_thumbnail.png`](./rich_thumbnail.png)** | `.png` | Original Rooms.xyz screenshot preview of the 3D space. |
 
 ---
