@@ -25,6 +25,12 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 
 ---
 
+## 🎥 Video Walkthrough
+[![Watch the video walkthrough on YouTube](https://youtube.com)](https://youtube.com)
+
+*Click the thumbnail above to watch the full room tour on YouTube.*
+---
+
 ## 📦 Repository Files
 
 | File | Format | Description |
