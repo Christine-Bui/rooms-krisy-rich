@@ -10,7 +10,7 @@
 
 <br>
 
-[![Preview of rich 3D room](./rich_thumnail_FNrX3B.png)](https://github.io)
+[![Preview of rich 3D room](./rich_thumnail.png)](https://github.io)
 
 *Click the preview image above to launch the interactive 3D room in your browser.*
 
