@@ -4,13 +4,13 @@
 
 **Created by `krisy` on Rooms.xyz**
 
-[![Live 3D Viewer](https://shields.io)](https://github.io)
+[![Live 3D Viewer](https://shields.io)](https://christine-bui.github.io/rooms-krisy-rich/)
 [![Download GLB](https://shields.io)](./rich.glb)
 [![Download ZIP](https://shields.io)](./rich.zip)
 
 <br>
 
-[![Preview of rich 3D room](./rich_thumnail.png)]([https://github.io](https://christine-bui.github.io/rooms-krisy-rich/))
+[![Preview of rich 3D room](./rich_thumnail.png)](https://christine-bui.github.io/rooms-krisy-rich/)
 
 *Click the preview image above to launch the interactive 3D room in your browser.*
 
@@ -35,7 +35,7 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 | **[`index.html`](./index.html)** | HTML / Web | Lightweight interactive 3D viewer powered by Google `<model-viewer>`. |
 | **[`rich.glb`](./rich.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
 | **[`rich.zip`](./rich.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets. |
-| **[`rich_thumnail_FNrX3B.png`](./rich_thumnail_FNrX3B.png)** | `.png` | Original Rooms.xyz screenshot preview of the 3D space. |
+| **[`rich_thumnail.png`](./rich_thumnail.png)** | `.png` | Original Rooms.xyz screenshot preview of the 3D space. |
 
 ---
 
