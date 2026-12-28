@@ -4,10 +4,6 @@
 
 **Created by `krisy` on Rooms.xyz**
 
-[![Live 3D Viewer](https://shields.io)](https://christine-bui.github.io/rooms-krisy-rich/)
-[![Download GLB](https://shields.io)](./rich.glb)
-[![Download ZIP](https://shields.io)](./rich.zip)
-
 <br>
 
 [![Preview of rich 3D room](./rich_thumnail.png)](https://christine-bui.github.io/rooms-krisy-rich/)
