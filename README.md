@@ -4,11 +4,11 @@
 
 **Created by `krisy` on Rooms.xyz**
 
-<a href="https://github.io">
-  <img src="./rich_thumnail.png" alt="Preview of rich 3D room" width="100%">
+<a href="https://christine-bui.github.io/rooms-krisy-rich/">
+  <img src="./rich_thumbnail.png" alt="Preview of rich 3D room" width="100%">
 </a>
 
-*Click the preview image above to launch the interactive 3D room in your browser, or [watch the full walkthrough on YouTube](https://youtu.be/kJHOha8Aw3Q).*
+*Click the preview image above to launch the interactive 3D room in your browser.*
 
 </div>
 
@@ -25,15 +25,30 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 
 ---
 
-## 🎥 Video Walkthrough
+## 🚀 Explore the Mansion
 
-<div align="center">
-  <a href="https://youtu.be/kJHOha8Aw3Q">
-    <img src="https://youtube.com" alt="Full Mansion Walkthrough: rich by krisy" width="75%">
-  </a>
-  <br>
-  <em>Click the thumbnail above to watch the full walkthrough on YouTube.</em>
-</div>
+<table>
+  <tr>
+    <td align="center" width="400">
+      <br>
+      <h3>🎥 Video Walkthrough</h3>
+      <p>Watch a full guided video tour through every floor, the garage, and the outdoor grounds.</p>
+      <a href="https://youtu.be/kJHOha8Aw3Q">
+        <strong>Watch on YouTube →</strong>
+      </a>
+      <br><br>
+    </td>
+    <td align="center" width="400">
+      <br>
+      <h3>🌐 Interactive 3D Viewer</h3>
+      <p>Rotate, zoom, and explore the 3D voxel model directly in your web browser.</p>
+      <a href="https://christine-bui.github.io/rooms-krisy-rich/">
+        <strong>Open Live 3D Room →</strong>
+      </a>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
 ---
 
