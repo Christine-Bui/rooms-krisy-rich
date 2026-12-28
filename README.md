@@ -57,8 +57,8 @@ This repository preserves **`rich`**, a multi-story voxel mansion originally bui
 | File | Format | Description |
 | :--- | :---: | :--- |
 | **[`index.html`](./index.html)** | HTML / Web | Lightweight interactive 3D viewer powered by Google `<model-viewer>`. |
-| **[`krisy_rich.glb`](./rich.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
-| **[`krisy_rich.zip`](./rich.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets. |
+| **[`krisy-rich.glb`](./rich.glb)** | `.glb` | Standalone binary 3D model ready for web viewers, Blender, or Unity. |
+| **[`krisy-rich.zip`](./rich.zip)** | `.zip` | Complete Rooms.xyz export archive containing original room assets. |
 | **[`rich_thumbnail.png`](./rich_thumbnail.png)** | `.png` | Original Rooms.xyz screenshot preview of the 3D space. |
 
 ---
